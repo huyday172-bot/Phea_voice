@@ -1,0 +1,7 @@
+{
+  "name": "YOUR-WORKER-NAME",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+  "placement": { "mode": "smart" },
+  "assets": { "directory": "./", "binding": "ASSETS" }
+}
